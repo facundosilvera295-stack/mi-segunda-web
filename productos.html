@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis productos</title>
+
+  <style>
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+
+    .producto {
+      background: lightblue;
+      padding: 30px;
+      text-align: center;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .productos {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+.producto img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+</head>
+
+<body>
+
+  <h1>Mi tienda online</h1>
+
+  <div class="productos">
+
+  <div class="producto">
+    <img src="zapatillas.jpg" alt="Zapatillas">
+    <h3>Zapatillas</h3>
+    <p>Precio: 150.000 Gs.</p>
+  </div>
+
+  <div class="producto">
+    <img src="remera.jpg" alt="Remera">
+    <h3>Remera</h3>
+    <p>Precio: 80.000 Gs.</p>
+  </div>
+
+  <div class="producto">
+    <img src="mochila.jpg" alt="Mochila">
+    <h3>Mochila</h3>
+    <p>Precio: 120.000 Gs.</p>
+  </div>
+
+  <div class="producto">
+    <img src="gorra.jpg" alt="Gorra">
+    <h3>Gorra</h3>
+    <p>Precio: 50.000 Gs.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
